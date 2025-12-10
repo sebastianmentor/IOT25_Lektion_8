@@ -1,0 +1,9 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "c:\\Users\\Sebastian\\Systementor\\Nackademin_IOT25\\c_cpp\\Lektioner\\IOT25_Lektion_8",
+            "binaryPath": "c:\\Users\\Sebastian\\Systementor\\Nackademin_IOT25\\c_cpp\\Lektioner\\IOT25_Lektion_8\\main.exe",
+            "binaryArgs": []
+        }
+    ]
+}
